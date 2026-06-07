@@ -1,0 +1,65 @@
+/* Mor Mürekkep — Panel teması */
+:root {
+  --mor: #6a35c9;
+  --lila: #d4c1ec;
+  --krem: #fdfbf7;
+  --mor-dark: #2a1245;
+}
+
+body {
+  background: var(--krem) !important;
+  font-family: "Segoe UI", system-ui, sans-serif !important;
+}
+
+[class*="AppHeader"],
+header[class*="css"] {
+  background: white !important;
+  border-bottom: 2px solid var(--lila) !important;
+}
+
+[class*="Sidebar"],
+nav[class*="Sidebar"] {
+  background: white !important;
+  border-right: 1px solid var(--lila) !important;
+}
+
+[class*="Sidebar"] a[class*="active"],
+[class*="SidebarNavLink"][class*="active"] {
+  background: rgba(106, 53, 201, 0.1) !important;
+  color: var(--mor) !important;
+  border-radius: 6px;
+}
+
+button[class*="Published"],
+button[class*="primary"],
+[class*="Button"][class*="primary"] {
+  background: var(--mor) !important;
+  border-color: var(--mor) !important;
+}
+
+button[class*="Published"]:hover,
+[class*="Button"][class*="primary"]:hover {
+  background: #5a2ba8 !important;
+}
+
+[class*="ControlPane"],
+[class*="EditorContainer"] {
+  background: var(--krem) !important;
+}
+
+[class*="PreviewPane"] {
+  border-left: 1px solid var(--lila) !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--mor) !important;
+  box-shadow: 0 0 0 2px rgba(106, 53, 201, 0.15) !important;
+}
+
+[class*="CollectionTop"] h1,
+[class*="PageTitle"] {
+  color: var(--mor-dark) !important;
+  font-weight: 600 !important;
+}

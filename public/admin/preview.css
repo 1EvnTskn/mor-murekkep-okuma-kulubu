@@ -1,0 +1,23 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2a1245;
+  line-height: 1.8;
+  padding: 1.5rem;
+  background: #fdfbf7;
+}
+
+h1, h2, h3 {
+  color: #2a1245;
+  font-family: Georgia, serif;
+}
+
+blockquote {
+  border-left: 4px solid #d4c1ec;
+  padding-left: 1rem;
+  color: #5a2ba8;
+  font-style: italic;
+}
+
+a {
+  color: #6a35c9;
+}

@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  --color-canvas: #fafafa;
+  --color-ink: #1d1d1f;
+  --color-ink-50: #f5f5f7;
+  --color-ink-100: #e8e8ed;
+  --color-ink-200: #d2d2d7;
+  --color-ink-300: #aeaeb2;
+  --color-ink-400: #86868b;
+  --color-ink-500: #6e6e73;
+  --color-ink-600: #48484a;
+  --color-ink-700: #3a3a3c;
+  --color-ink-800: #2c2c2e;
+  --color-ink-900: #1d1d1f;
+  --color-krem: #fdfbf7;
+  --color-mor: #6a35c9;
+  --color-mor-50: #f5f0fc;
+  --color-mor-100: #ebe0f9;
+  --color-mor-200: #d4c1ec;
+  --color-mor-500: #6a35c9;
+  --color-mor-600: #5a2ba8;
+  --color-mor-700: #4a2287;
+  --color-mor-800: #3a1a66;
+  --color-mor-900: #2a1245;
+  --color-lila: #d4c1ec;
+  --color-murekkep-light: #e8ddf5;
+  --color-murekkep-fade: rgba(106, 53, 201, 0.1);
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-source-sans);
+}
+
+:root {
+  --background: #fdfbf7;
+  --foreground: #2a1245;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-source-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+::selection {
+  background: rgba(106, 53, 201, 0.18);
+  color: #2a1245;
+}
+
+/* Site butonları */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-md bg-mor px-6 py-3 font-sans text-sm font-semibold text-krem shadow-sm transition-all hover:bg-mor-600 hover:shadow-md;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-md border border-lila bg-white px-6 py-3 font-sans text-sm font-semibold text-mor-800 transition-all hover:border-mor/30 hover:bg-mor-50;
+}
+
+/* Mor mürekkep leke maskesi — navbar hover vb. */
+.ink-stain-hover {
+  position: relative;
+  isolation: isolate;
+}
+
+.ink-stain-hover::before {
+  content: "";
+  position: absolute;
+  inset: -4px -8px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  background-color: rgba(212, 193, 236, 0.35);
+  mask-image: radial-gradient(
+    ellipse 90% 80% at 50% 50%,
+    black 20%,
+    transparent 70%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 90% 80% at 50% 50%,
+    black 20%,
+    transparent 70%
+  );
+  border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%;
+}
+
+.ink-stain-hover:hover::before,
+.ink-stain-hover[data-active="true"]::before {
+  opacity: 1;
+}
+
+/* Kart kenarları — düzensiz mürekkep lekesi */
+.ink-border {
+  position: relative;
+}
+
+.ink-border::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  background: linear-gradient(
+    135deg,
+    rgba(106, 53, 201, 0.25),
+    rgba(212, 193, 236, 0.5)
+  );
+  border-radius: 38% 62% 58% 42% / 48% 55% 45% 52%;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.ink-border:hover::after {
+  transform: scale(1.02) rotate(0.5deg);
+  opacity: 0.9;
+}
+
+/* Prose — inceleme sayfası */
+.prose-murekkep {
+  --tw-prose-body: #3a1a66;
+  --tw-prose-headings: #2a1245;
+  --tw-prose-links: #6a35c9;
+  --tw-prose-bold: #4a2287;
+  --tw-prose-quotes: #5a2ba8;
+  --tw-prose-quote-borders: #d4c1ec;
+}

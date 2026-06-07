@@ -1,0 +1,164 @@
+# Mor Mürekkep Okuma Kulübü — İçerik Paneli
+
+local_backend: true
+
+backend:
+  name: git-gateway
+  branch: main
+
+logo_url: /logo.png
+site_url: http://localhost:3000
+display_url: http://localhost:3000
+media_folder: public/uploads
+public_folder: /uploads
+locale: tr
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: blog
+    label: Kitap İncelemeleri
+    label_singular: İnceleme
+    folder: content/blog
+    create: true
+    slug: "{{title}}"
+    extension: mdx
+    format: frontmatter
+    identifier_field: title
+    summary: "{{title}} — {{bookAuthor}}"
+    preview_path: "blog/{{slug}}"
+    sortable_fields: [date, title, bookAuthor, author]
+    view_filters:
+      - label: Ayın Kitabı
+        field: bookOfMonth
+        pattern: true
+    fields:
+      - label: Kitap Adı
+        name: title
+        widget: string
+        required: true
+      - label: Kitap Yazarı
+        name: bookAuthor
+        widget: string
+        required: true
+      - label: Kısa Özet
+        name: excerpt
+        widget: text
+        required: true
+        hint: "Ana sayfa ve kartlarda görünen 2-3 cümlelik özet."
+      - label: Yayın Tarihi
+        name: date
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        required: true
+      - label: İncelemeyi Yazan
+        name: author
+        widget: string
+        required: true
+        hint: "İncelemeyi yazan kulüp üyesinin adı."
+      - label: Ayın Kitabı mı?
+        name: bookOfMonth
+        widget: boolean
+        default: false
+        hint: "Aynı anda yalnızca bir incelemede işaretli olsun."
+      - label: Kapak Görseli (adres)
+        name: coverImage
+        widget: string
+        required: false
+        hint: "http://localhost:3000/panel adresinden görsel yükleyin → 'Adresi Kopyala' → buraya yapıştırın. Örn: /uploads/kapak-1234567890.jpg"
+        pattern:
+          - "^$|^/uploads/[a-zA-Z0-9._-]+\\.(jpg|jpeg|png|webp|gif|svg)$"
+          - "/panel sayfasından yükleyip çıkan adresi yapıştırın. Örn: /uploads/kapak-123.jpg"
+      - label: İnceleme Metni
+        name: body
+        widget: markdown
+        required: true
+
+  - name: quotes
+    label: Alıntılar
+    files:
+      - label: Tüm Alıntılar
+        name: all
+        file: content/quotes/quotes.json
+        fields:
+          - label: Alıntı Listesi
+            name: quotes
+            widget: list
+            label_singular: Alıntı
+            summary: "{{fields.bookTitle}} — {{fields.bookAuthor}}"
+            fields:
+              - label: Alıntı Metni
+                name: text
+                widget: text
+                required: true
+              - label: Kitap Adı
+                name: bookTitle
+                widget: string
+                required: true
+              - label: Yazar
+                name: bookAuthor
+                widget: string
+                required: true
+
+  - name: settings
+    label: Site Ayarları
+    files:
+      - label: Genel Ayarlar
+        name: site
+        file: content/settings/site.json
+        fields:
+          - label: Ana Sayfa Başlığı
+            name: heroTitle
+            widget: string
+            required: true
+          - label: Ana Sayfa Alt Yazısı
+            name: heroSubtitle
+            widget: text
+            required: true
+          - label: Footer Açıklaması
+            name: footerTagline
+            widget: string
+            required: true
+          - label: Instagram Linki
+            name: instagramUrl
+            widget: string
+            required: false
+            hint: "Örn: https://www.instagram.com/mmor.murekkep/"
+          - label: 1000Kitap Linki
+            name: oneKUrl
+            widget: string
+            required: false
+            hint: "Örn: https://1000kitap.com/mormurekkepokuma"
+
+  - name: pages
+    label: Sayfalar
+    files:
+      - label: Biz Kimiz
+        name: biz-kimiz
+        file: content/pages/biz-kimiz.json
+        fields:
+          - label: Giriş Paragrafı
+            name: intro
+            widget: text
+            required: true
+          - label: Hikâye Paragrafı
+            name: story
+            widget: text
+            required: true
+          - label: Misyon Başlığı
+            name: missionTitle
+            widget: string
+            default: Misyonumuz
+          - label: Misyon Metni
+            name: mission
+            widget: text
+            required: true
+          - label: Katılım Başlığı
+            name: joinTitle
+            widget: string
+            default: Bize Katılın
+          - label: Katılım Metni
+            name: join
+            widget: text
+            required: true

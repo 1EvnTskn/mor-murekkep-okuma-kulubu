@@ -1,0 +1,70 @@
+{
+  "authors": [
+    {
+      "slug": "ahmet-hamdi-tanpinar",
+      "name": "Ahmet Hamdi Tanpınar",
+      "photo": "/uploads/kapak-1780753039918.jpg",
+      "birthYear": "1901",
+      "deathYear": "1962",
+      "nationality": "Türk yazar",
+      "bio": "Şiir, roman ve deneme alanlarında üretmiş; özellikle zaman, bellek ve modernleşme temalarıyla Türk edebiyatına özgün bir perspektif kazandırmıştır.\n\nEserlerinde bireyin iç dünyası ile dönemin sosyal dokusu arasındaki gerilimi ustalıkla işler.",
+      "works": [
+        "Saatleri Ayarlama Enstitüsü",
+        "Huzur",
+        "Beş Şehir",
+        "Mahur Beste"
+      ]
+    },
+    {
+      "slug": "leigh-bardugo",
+      "name": "Leigh Bardugo",
+      "photo": "/uploads/kapak-1780753078708.jpg",
+      "birthYear": "1973",
+      "nationality": "Amerikalı yazar",
+      "bio": "Grisha evreniyle tanınan Leigh Bardugo, genç yetişkin fantezi türünde karakter odaklı ve atmosferik anlatımıyla öne çıkar.\n\nGüç, kimlik ve aidiyet temalarını sadece macera değil, aynı zamanda duygusal bir yolculuk olarak sunar.",
+      "works": [
+        "Gölge ve Kemik",
+        "Altın ve Gölge",
+        "Six of Crows",
+        "Ninth House"
+      ]
+    },
+    {
+      "slug": "marlo-morgan",
+      "name": "Marlo Morgan",
+      "photo": "/uploads/kapak-1780753134970.jpg",
+      "birthYear": "1937",
+      "nationality": "Amerikalı yazar",
+      "bio": "Alternatif tıp ve yerli kültürler üzerine çalışmalarıyla bilinen Marlo Morgan, Mutant Message Down Under ile geniş okur kitlesine ulaşmıştır.\n\nAnlatılarında doğa, topluluk ve manevi dönüşüm temaları ön plandadır.",
+      "works": [
+        "Mutant Message Down Under",
+        "Bir Çift Yürek"
+      ]
+    },
+    {
+      "slug": "muhyiddin-zinar",
+      "name": "Muhyiddin Zınar",
+      "photo": "/uploads/kapak-1780753183422.jpg",
+      "nationality": "Kürt yazar",
+      "bio": "Tasavvuf ve manevi arayış temalarını edebi bir dille ele alan Muhyiddin Zınar, okuyucuyu içsel bir yolculuğa davet eden anlatılarıyla tanınır.\n\nEserlerinde inanç, hafıza ve insanın kendini arayışı süregelen bir tema olarak işlenir.",
+      "works": [
+        "Said Kurtluğun Kayıp Risalesi"
+      ]
+    },
+    {
+      "slug": "sabahattin-ali",
+      "name": "Sabahattin Ali",
+      "photo": "/uploads/kapak-1780753291385.jpg",
+      "birthYear": "1907",
+      "deathYear": "1948",
+      "nationality": "Türk yazar",
+      "bio": "Öykü ve romanda sade ama derin bir anlatı diliyle tanınan Sabahattin Ali, Türk edebiyatının en çok okunan yazarlarından biridir.\n\nToplumsal gerçekçilik ile içsel monologları bir araya getiren eserleri, yalnızlık, adalet ve insan ruhunun kırılganlığı üzerine kalıcı sorular sorar.",
+      "works": [
+        "Kürk Mantolu Madonna",
+        "İçimizdeki Şeytan",
+        "Kuyucaklı Yusuf",
+        "Değirmen"
+      ]
+    }
+  ]
+}

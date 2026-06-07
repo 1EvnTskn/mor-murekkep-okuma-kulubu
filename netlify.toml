@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Decap CMS — config dosyasına doğrudan erişimi engelle
+[[headers]]
+  for = "/admin/config.yml"
+  [headers.values]
+    X-Robots-Tag = "noindex"
